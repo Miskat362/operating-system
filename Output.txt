@@ -1,0 +1,11 @@
+Acer@Miskat-Ahmmed MINGW64 /d/Vs code/OperatingSystem
+$ bash Ques_01.sh
+Enter your name: Miskat Ahmmed
+a) Your name is: Miskat Ahmmed
+----------------------
+Enter your city: Dhaka
+b) Your City is: Dhaka
+----------------------
+Enter your password:
+c) Password captured successfully
+Password is: 1234
